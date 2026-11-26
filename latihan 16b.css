@@ -1,0 +1,282 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0c0b18;
+    color: white;
+}
+
+/* HEADER */
+.hero {
+    min-height: 430px;
+    background: linear-gradient(135deg, #17122d, #382052, #101b38);
+    padding: 25px 7%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: #e5a8ff;
+    margin-right: auto;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e5a8ff;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 95px 10px 55px;
+}
+
+.welcome {
+    color: #e5a8ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    margin: 15px 0;
+    letter-spacing: 5px;
+}
+
+.hero-content h1 span {
+    color: #d79bff;
+}
+
+.hero-content p {
+    color: #d3c9e5;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b46be5;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #9146c4;
+    transform: translateY(-4px);
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    padding: 45px 20px;
+    background: #171329;
+}
+
+.intro h2 {
+    color: #dfaaff;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    color: #c6bdd8;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* CONTENT */
+.container {
+    padding: 60px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title p {
+    color: #d79bff;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+/* ANIME CARDS */
+.anime-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #19172b;
+    border: 1px solid #37304e;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #c17af0;
+    box-shadow: 0 10px 25px #00000055;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.04);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.category {
+    color: #d49aff;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.card h3 {
+    margin: 12px 0;
+    font-size: 21px;
+}
+
+.card-content p {
+    color: #c1bbd0;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ABOUT */
+.about {
+    padding: 60px 7%;
+    background: #171329;
+}
+
+.about-box {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+    background: #211b36;
+    padding: 40px 25px;
+    border-radius: 20px;
+    border: 1px solid #49345e;
+}
+
+.about-icon {
+    font-size: 40px;
+    color: #dca6ff;
+    margin-bottom: 15px;
+}
+
+.about-box h2 {
+    margin: 12px 0;
+    color: #e3b4ff;
+}
+
+.about-box p {
+    color: #c7bfd5;
+    line-height: 1.8;
+}
+
+.signature {
+    margin-top: 20px;
+    color: #dfaaff !important;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: #080711;
+}
+
+footer h3 {
+    color: #dca6ff;
+    margin-bottom: 12px;
+    letter-spacing: 3px;
+}
+
+footer p {
+    color: #aaa0ba;
+    font-size: 12px;
+    margin: 7px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+    .anime-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 550px) {
+    .anime-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav h2 {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .hero-content {
+        padding-top: 75px;
+    }
+
+    .section-title h2 {
+        font-size: 24px;
+    }
+}
+
+.foto-about {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 20px auto;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #d79bff;
+    box-shadow: 0 0 20px #b46be5;
+}
+
